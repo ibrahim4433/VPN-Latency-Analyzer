@@ -1,0 +1,29 @@
+# Local credentials & auth files (NEVER commit real credentials)
+pass.txt
+auth.txt
+auth.conf
+**/auth.txt
+**/auth.conf
+
+# Private VPN configs & provider inputs
+ORG/
+input/*.txt
+input/*.conf
+input/*.ovpn
+!input/auth.txt.example
+configs/**/*.ovpn
+configs/ovpn-*/
+configs/main/
+
+# Benchmark outputs & runtime logs
+logs/*.csv
+logs/openvpn/*.log
+logs/openvpn/*.txt
+
+# Archives, IDE workspaces & temporary files
+*.7z
+*.zip
+*.code-workspace
+*.tmp
+__pycache__/
+*.pyc
